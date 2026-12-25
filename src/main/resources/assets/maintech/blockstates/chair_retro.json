@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"maintech:block/chair_retro"},"facing=east":{"model":"maintech:block/chair_retro","y":90},"facing=south":{"model":"maintech:block/chair_retro","y":180},"facing=west":{"model":"maintech:block/chair_retro","y":270}}}

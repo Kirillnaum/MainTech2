@@ -1,0 +1,1 @@
+{"parent":"maintech:block/chair_retro","display":{"gui":{"rotation":[25,140,0],"translation":[0,-2,0],"scale":[0.55,0.55,0.55]},"ground":{"scale":[0.35,0.35,0.35]},"firstperson_righthand":{"rotation":[0,135,0],"scale":[0.35,0.35,0.35]},"thirdperson_righthand":{"rotation":[60,135,0],"scale":[0.3,0.3,0.3]}}}

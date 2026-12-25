@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+group = 'maintech'
+version = '0.3.0'
+base { archivesName = 'maintech-1.20.1' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods { maintech { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            arg '--nogui'
+            mods { maintech { source sourceSets.main } }
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+tasks.named('jar') {
+    manifest {
+        attributes('Implementation-Title': 'MainTech', 'Implementation-Version': project.version)
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.register('coreTest', JavaExec) {
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'CoreTest'
+}
+tasks.named('check') { dependsOn 'coreTest' }

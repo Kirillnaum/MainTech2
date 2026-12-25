@@ -1,0 +1,1 @@
+{"parent":"maintech:block/desk_mid_item","display":{"gui":{"rotation":[25,200,0],"translation":[0,-1,0],"scale":[0.38,0.38,0.38]},"ground":{"scale":[0.25,0.25,0.25],"translation":[0,2,0]},"firstperson_righthand":{"rotation":[0,200,0],"scale":[0.25,0.25,0.25]},"thirdperson_righthand":{"rotation":[60,200,0],"scale":[0.2,0.2,0.2]}}}
